@@ -31,7 +31,7 @@ The data were integrated from ADAM, INSTED, the Royal Brisbane TOF-MRA Intracran
 
 No patient-level image, annotation, mesh, or CFD-result file is stored in this Git repository. This is intentional: public access to a source dataset does not necessarily grant permission to redistribute it or its derivatives.
 
-The [data card](docs/DATA.md) records the exact release boundary, source links, attribution requirements, and access restrictions. In particular, ADAM data and all data derived from it must be obtained directly from the challenge organizers; private IAVS cases are not released. The Royal Brisbane source dataset is CC0 and can be downloaded from [OpenNeuro ds005096](https://openneuro.org/datasets/ds005096). Any IAVS-derived public assets will be versioned and deposited separately rather than committed to Git.
+The [data card](docs/DATA.md) records the exact release boundary, source links, attribution requirements, and access restrictions. In particular, ADAM data and all data derived from it must be obtained directly from the challenge organizers; private IAVS cases are not released. The Royal Brisbane source dataset is CC0 and can be downloaded from [OpenNeuro ds005096](https://openneuro.org/datasets/ds005096). Public IAVS data releases are hosted on [Hugging Face](https://huggingface.co/datasets/battleHeaven/IAVS-Royal-CFD); consult its Dataset Card for the current release scope and version.
 
 ## CFD applicability evaluation
 
@@ -57,7 +57,7 @@ The runnable [CFD-AS reference implementation](cfd_as/README.md), its environmen
 | --- | --- |
 | Paper, citation, and dataset documentation | Available |
 | Source-data access and redistribution policy | Available |
-| Public IAVS derivative-data release | In preparation; see the data card |
+| Public IAVS derivative-data release | Available on [Hugging Face](https://huggingface.co/datasets/battleHeaven/IAVS-Royal-CFD) |
 | CFD-AS implementation | Available in [`cfd_as/`](cfd_as/README.md) |
 | Baseline training/inference code and weights | In preparation |
 

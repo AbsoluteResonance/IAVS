@@ -28,7 +28,11 @@ The 587 figure counts individual aneurysms, not examinations. A single examinati
 
 This table takes precedence over a broad label such as “public data.” A source may be publicly reachable while still prohibiting redistribution. The ADAM restriction applies to its data and derivatives, so no ADAM-derived crop, mask, mesh, centerline, CFD result, case list, or result file may be added to this repository or a public release.
 
-## Release plan for public IAVS derivatives
+## Public release
+
+Public IAVS derivative releases are hosted on [Hugging Face](https://huggingface.co/datasets/battleHeaven/IAVS-Royal-CFD). The Hugging Face Dataset Card is the authoritative description of the current release scope, contents, version, license, and source provenance.
+
+## Release plan for subsequent public IAVS derivatives
 
 Publicly releasable IAVS-derived artifacts will be deposited as versioned archives outside Git after provenance, license compatibility, and de-identification review. Each archive will include:
 
@@ -39,7 +43,7 @@ Publicly releasable IAVS-derived artifacts will be deposited as versioned archiv
 - a description of preprocessing and quality control; and
 - checksums for archive integrity.
 
-Until a release DOI is added here, the only supported route to source images and labels is the original provider. The absence of a file from this repository does not grant permission to reconstruct or redistribute it from an IAVS-derived artifact.
+For sources without an explicit IAVS derivative release, the only supported route to source images and labels remains the original provider. The absence of a file from this repository does not grant permission to reconstruct or redistribute it from an IAVS-derived artifact.
 
 ## Intended use
 
